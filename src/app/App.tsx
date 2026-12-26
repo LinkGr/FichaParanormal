@@ -1,5 +1,9 @@
+import UIButton from "@/components/UIButton";
+
 function App() {
-	return <></>;
+	return <main>
+		<UIButton />
+	</main>;
 }
 
 export default App;

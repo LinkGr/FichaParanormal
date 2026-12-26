@@ -1,0 +1,299 @@
+@import "tailwindcss";
+
+@layer mask-fade {
+	.mask-fade-t {
+		-webkit-mask-image: linear-gradient(
+			to top,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+		mask-image: linear-gradient(
+			to top,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+	}
+
+	.mask-fade-b {
+		-webkit-mask-image: linear-gradient(
+			to bottom,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+		mask-image: linear-gradient(
+			to bottom,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+	}
+
+	.mask-fade-l {
+		-webkit-mask-image: linear-gradient(
+			to left,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+		mask-image: linear-gradient(
+			to left,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+	}
+
+	.mask-fade-r {
+		-webkit-mask-image: linear-gradient(
+			to right,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+		mask-image: linear-gradient(
+			to right,
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+	}
+
+	.mask-fade-y {
+		-webkit-mask-image: linear-gradient(
+			to bottom,
+			transparent calc(100% - var(--mask-end, 100%)),
+			black calc(100% - var(--mask-start, 80%)),
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+		mask-image: linear-gradient(
+			to bottom,
+			transparent calc(100% - var(--mask-end, 100%)),
+			black calc(100% - var(--mask-start, 80%)),
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+	}
+
+	.mask-fade-x {
+		-webkit-mask-image: linear-gradient(
+			to right,
+			transparent calc(100% - var(--mask-end, 100%)),
+			black calc(100% - var(--mask-start, 80%)),
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+		mask-image: linear-gradient(
+			to right,
+			transparent calc(100% - var(--mask-end, 100%)),
+			black calc(100% - var(--mask-start, 80%)),
+			black var(--mask-start, 80%),
+			transparent var(--mask-end, 100%)
+		);
+	}
+}
+
+@layer mask-fade-scroll {
+	.mask-fade-scroll-t {
+		-webkit-mask-image:
+			linear-gradient(
+				to top,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		-webkit-mask-size:
+			calc(100% - 10px) 100%,
+			10px 100%;
+		-webkit-mask-position:
+			left top,
+			right top;
+		-webkit-mask-repeat: no-repeat;
+
+		mask-image:
+			linear-gradient(
+				to top,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		mask-size:
+			calc(100% - 10px) 100%,
+			10px 100%;
+		mask-position:
+			left top,
+			right top;
+		mask-repeat: no-repeat;
+	}
+
+	.mask-fade-scroll-b {
+		-webkit-mask-image:
+			linear-gradient(
+				to bottom,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		-webkit-mask-size:
+			calc(100% - 10px) 100%,
+			10px 100%;
+		-webkit-mask-position:
+			left top,
+			right top;
+		-webkit-mask-repeat: no-repeat;
+
+		mask-image:
+			linear-gradient(
+				to bottom,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		mask-size:
+			calc(100% - 10px) 100%,
+			10px 100%;
+		mask-position:
+			left top,
+			right top;
+		mask-repeat: no-repeat;
+	}
+
+	.mask-fade-scroll-l {
+		-webkit-mask-image:
+			linear-gradient(
+				to left,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		-webkit-mask-size:
+			100% calc(100% - 10px),
+			100% 10px;
+		-webkit-mask-position:
+			left top,
+			left bottom;
+		-webkit-mask-repeat: no-repeat;
+
+		mask-image:
+			linear-gradient(
+				to left,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		mask-size:
+			100% calc(100% - 10px),
+			100% 10px;
+		mask-position:
+			left top,
+			left bottom;
+		mask-repeat: no-repeat;
+	}
+
+	.mask-fade-scroll-r {
+		-webkit-mask-image:
+			linear-gradient(
+				to right,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		-webkit-mask-size:
+			100% calc(100% - 10px),
+			100% 10px;
+		-webkit-mask-position:
+			left top,
+			left bottom;
+		-webkit-mask-repeat: no-repeat;
+
+		mask-image:
+			linear-gradient(
+				to right,
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		mask-size:
+			100% calc(100% - 10px),
+			100% 10px;
+		mask-position:
+			left top,
+			left bottom;
+		mask-repeat: no-repeat;
+	}
+
+	.mask-fade-scroll-x {
+		-webkit-mask-image:
+			linear-gradient(
+				to right,
+				transparent calc(100% - var(--mask-end, 100%)),
+				black calc(100% - var(--mask-start, 80%)),
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		-webkit-mask-size:
+			100% calc(100% - 10px),
+			100% 10px;
+		-webkit-mask-position:
+			left top,
+			left bottom;
+		-webkit-mask-repeat: no-repeat;
+
+		mask-image:
+			linear-gradient(
+				to right,
+				transparent calc(100% - var(--mask-end, 100%)),
+				black calc(100% - var(--mask-start, 80%)),
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		mask-size:
+			100% calc(100% - 10px),
+			100% 10px;
+		mask-position:
+			left top,
+			left bottom;
+		mask-repeat: no-repeat;
+	}
+
+	.mask-fade-scroll-y {
+		-webkit-mask-image:
+			linear-gradient(
+				to bottom,
+				transparent calc(100% - var(--mask-end, 100%)),
+				black calc(100% - var(--mask-start, 80%)),
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		-webkit-mask-size:
+			calc(100% - 10px) 100%,
+			10px 100%;
+		-webkit-mask-position:
+			left top,
+			right top;
+		-webkit-mask-repeat: no-repeat;
+
+		mask-image:
+			linear-gradient(
+				to bottom,
+				transparent calc(100% - var(--mask-end, 100%)),
+				black calc(100% - var(--mask-start, 80%)),
+				black var(--mask-start, 80%),
+				transparent var(--mask-end, 100%)
+			),
+			linear-gradient(black, black);
+		mask-size:
+			calc(100% - 10px) 100%,
+			10px 100%;
+		mask-position:
+			left top,
+			right top;
+		mask-repeat: no-repeat;
+	}
+}
+
+@utility mask-fade-start-* {
+	--mask-start: --value([percentage], [length]);
+}
+
+@utility mask-fade-end-* {
+	--mask-end: --value([percentage], [length]);
+}

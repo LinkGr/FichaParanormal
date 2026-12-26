@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer p-responsive {
+	.px-responsive {
+		padding-inline: clamp(1rem, -0.2431rem+5.3039vw, 4rem);
+	}
+}

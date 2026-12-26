@@ -1,4 +1,12 @@
 @import "tailwindcss";
 
-@theme {
-}
+@import "./colors.css";
+@import "./fonts.css";
+@import "./spacing-and-sizes.css";
+
+@import "./base.css";
+@import "./utilities.css";
+
+/* Features */
+@import "./features/variable-colors.css";
+@import "./features/fade-content.css";

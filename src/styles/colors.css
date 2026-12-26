@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/*Light Color*/
+@theme {
+	/*Text*/
+	--color-foreground: var(--color-zinc-950);
+	--color-foreground-muted: var(--color-zinc-500);
+	--color-foreground-disabled: var(--color-zinc-400);
+
+	/*BG*/
+	--color-background-dark: var(--color-zinc-300);
+	--color-background: var(--color-zinc-100);
+	--color-background-light: var(--color-zinc-50);
+
+	/*Borders*/
+	--color-accent: var(--color-zinc-500);
+	--color-muted: var(--color-zinc-400);
+	--color-disabled: var(--color-zinc-300);
+}
+
+/*Dark Color*/
+:root[data-theme="dark"] {
+	color-scheme: dark;
+
+	/*Text*/
+	--color-foreground: var(--color-zinc-50);
+	--color-foreground-muted: var(--color-zinc-400);
+	--color-foreground-disabled: var(--color-zinc-600);
+
+	/*BG*/
+	--color-background-dark: var(--color-zinc-950);
+	--color-background: var(--color-zinc-900);
+	--color-background-light: var(--color-zinc-800);
+
+	/*Borders*/
+	--color-accent: var(--color-zinc-600);
+	--color-muted: var(--color-zinc-700);
+	--color-disabled: var(--color-zinc-800);
+}
