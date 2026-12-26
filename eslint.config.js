@@ -28,7 +28,7 @@ export default defineConfig([
 		settings: {
 			"better-tailwindcss": {
 				// Caminho do CSS onde está o @import "tailwindcss";
-				entryPoint: "src/index.css",
+				entryPoint: "src/styles/index.css",
 				// Opcional: funções extras onde você escreve classes Tailwind
 				callees: ["twMerge", "twJoin", "tv", "cn"],
 			},

@@ -10,3 +10,4 @@
 /* Features */
 @import "./features/variable-colors.css";
 @import "./features/fade-content.css";
+@import "./features/scroll-bar.css";
