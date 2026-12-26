@@ -1,12 +1,18 @@
 import type { ComponentProps } from "react";
+import { Outlet } from "react-router";
 import { twMerge } from "tailwind-merge";
 
-const PageContainer = ({ className, ...props }: ComponentProps<"main">) => {
+const PageContainer = ({
+	className,
+	...props
+}: Omit<ComponentProps<"main">, "children">) => {
 	return (
 		<main
-			className={twMerge("flex h-dvh w-dvw flex-col", className)}
+			className={twMerge("relative flex h-dvh w-dvw flex-col", className)}
 			{...props}
-		/>
+		>
+			<Outlet />
+		</main>
 	);
 };
 

@@ -1,5 +1,9 @@
+import { useParams } from "react-router";
+
 const Character = () => {
-	return <main></main>;
+	const { characterID } = useParams();
+
+	return <main>Teste</main>;
 };
 
 export default Character;
