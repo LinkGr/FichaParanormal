@@ -1,12 +1,9 @@
-import UiButton from "@/components/buttons/UiButton";
-import { NavLink } from "react-router";
-
 const Home = () => {
-	return <main>
-		<NavLink to="">
-			<UiButton>Teste</UiButton>
-		</NavLink>
-	</main>;
+	return (
+		<main className="">
+			<HeroSection />
+		</main>
+	);
 };
 
 export default Home;
