@@ -1,10 +1,15 @@
-import UiButton from "@/components/buttons/UiButton";
+import Character from "@/pages/Character";
+import Home from "@/pages/Home";
+import { BrowserRouter, Route, Routes } from "react-router";
 
 function App() {
 	return (
-		<main className="">
-			
-		</main>
+		<BrowserRouter>
+			<Routes>
+				<Route path="" element={<Home />} />
+				<Route path="character" element={<Character />} />
+			</Routes>
+		</BrowserRouter>
 	);
 }
 
