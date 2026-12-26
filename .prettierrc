@@ -1,0 +1,27 @@
+{
+	"useTabs": true,
+	"tabWidth": 4,
+	"printWidth": 80,
+	"semi": true,
+	"singleQuote": false,
+	"jsxSingleQuote": false,
+	"trailingComma": "all",
+	"bracketSpacing": true,
+	"bracketSameLine": false,
+	"arrowParens": "always",
+	"endOfLine": "lf",
+	"plugins": [
+		"@ianvs/prettier-plugin-sort-imports",
+		"prettier-plugin-tailwindcss"
+	],
+	"importOrder": [
+		"^react$",
+		"<THIRD_PARTY_MODULES>",
+		"",
+		"^@/(.*)$",
+		"",
+		"^[./]"
+	],
+	"tailwindStylesheet": "./src/index.css",
+	"tailwindFunctions": ["twMerge", "tv"]
+}
