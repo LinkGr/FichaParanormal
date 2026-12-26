@@ -1,7 +1,1 @@
 @import "tailwindcss";
-
-@utility text-trim {
-	line-height: 1;
-	text-box-trim: trim-both;
-	text-box-edge: text alphabetic;
-}

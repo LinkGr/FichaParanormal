@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @import "./colors.css";
-@import "./fonts.css";
+@import "./fonts-and-texts.css";
 @import "./spacing-and-sizes.css";
 
 @import "./base.css";
