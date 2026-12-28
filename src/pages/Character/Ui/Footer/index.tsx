@@ -1,5 +1,9 @@
 const Footer = () => {
-	return <footer className="h-14 bg-blue-500">Footer</footer>;
+	return (
+		<footer className="flex h-14 w-full items-center justify-center border-t border-t-black/15">
+			<span>Footer</span>
+		</footer>
+	);
 };
 
 export default Footer;
