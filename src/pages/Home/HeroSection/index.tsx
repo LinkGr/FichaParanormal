@@ -1,6 +1,7 @@
-import { v7 as uuidv7 } from "uuid";
-import UiButton from "@/components/buttons/UiButton";
 import { NavLink } from "react-router";
+import { v7 as uuidv7 } from "uuid";
+
+import UiButton from "@/components/buttons/UiButton";
 
 const HeroSection = () => {
 	return (
