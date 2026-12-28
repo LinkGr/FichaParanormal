@@ -44,8 +44,14 @@
 	--text-description--font-weight: 300;
 }
 
-@utility text-trim {
+@utility trim-text {
 	line-height: 1;
 	text-box-trim: trim-both;
 	text-box-edge: text alphabetic;
+}
+
+@utility trim-cap {
+	line-height: 1;
+	text-box-trim: trim-both;
+	text-box-edge: cap alphabetic;
 }
