@@ -1,5 +1,5 @@
 const Habilities = () => {
-	return <section></section>;
+	return <section>Habilidades</section>;
 };
 
 export default Habilities;

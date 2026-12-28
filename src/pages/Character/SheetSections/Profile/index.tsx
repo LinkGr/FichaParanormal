@@ -1,5 +1,5 @@
 const Profile = () => {
-	return <section></section>;
+	return <section>Perfil</section>;
 };
 
 export default Profile;

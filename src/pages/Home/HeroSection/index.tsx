@@ -16,10 +16,13 @@ const HeroSection = () => {
 				</p>
 			</section>
 			<section className="grid-row-2 grid w-full max-w-100 justify-center gap-2 md:grid-cols-2 md:grid-rows-none">
-				<NavLink to="" className="w-full">
+				<NavLink
+					to={`personagem/${uuidv7()}/perfil`}
+					className="w-full"
+				>
 					<UiButton className="w-full">Novo Personagem</UiButton>
 				</NavLink>
-				<NavLink to={`personagem/${uuidv7()}`} className="w-full">
+				<NavLink to="" className="w-full">
 					<UiButton className="w-full">Personagens Salvos</UiButton>
 				</NavLink>
 			</section>

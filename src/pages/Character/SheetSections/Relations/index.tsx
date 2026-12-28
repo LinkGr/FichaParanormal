@@ -1,5 +1,5 @@
 const Relations = () => {
-	return <section></section>;
+	return <section>Relações</section>;
 };
 
 export default Relations;

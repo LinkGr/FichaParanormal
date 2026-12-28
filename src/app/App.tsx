@@ -2,12 +2,12 @@ import { BrowserRouter, Route, Routes } from "react-router";
 
 import PageContainer from "@/components/PageContainer";
 import Character from "@/pages/Character";
-import Attributes from "@/pages/Character/Sections/Attributes";
-import Habilities from "@/pages/Character/Sections/Habilities";
-import Inventory from "@/pages/Character/Sections/Inventory";
-import Profile from "@/pages/Character/Sections/Profile";
-import Relations from "@/pages/Character/Sections/Relations";
-import Skills from "@/pages/Character/Sections/Skills";
+import Attributes from "@/pages/Character/SheetSections/Attributes";
+import Habilities from "@/pages/Character/SheetSections/Habilities";
+import Inventory from "@/pages/Character/SheetSections/Inventory";
+import Profile from "@/pages/Character/SheetSections/Profile";
+import Relations from "@/pages/Character/SheetSections/Relations";
+import Skills from "@/pages/Character/SheetSections/Skills";
 import Home from "@/pages/Home";
 
 function App() {
