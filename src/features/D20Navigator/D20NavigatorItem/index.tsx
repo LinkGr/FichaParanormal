@@ -1,3 +1,4 @@
+import NavigationStore from "@/stores/NavigationStore";
 import type { ElementType } from "react";
 import { NavLink, type NavLinkProps } from "react-router";
 import { twMerge, type ClassNameValue } from "tailwind-merge";
@@ -13,8 +14,10 @@ const D20NavigatorItem = ({
 	className,
 	...props
 }: TD20NavigatorItem) => {
+	const closeNavigation = NavigationStore((state) => state.closeNavigation);
 	return (
 		<NavLink
+			onClick={closeNavigation}
 			className={twMerge(
 				"absolute flex size-20 flex-col items-center justify-center gap-1 rounded-[3000px] bg-foreground-muted",
 				className as ClassNameValue,

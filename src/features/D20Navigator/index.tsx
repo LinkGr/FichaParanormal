@@ -13,11 +13,11 @@ const positionList = [
 
 const D20Navigator = () => {
 	return (
-		<section className="absolute bottom-0 left-1/2 z-2 mb-10 size-60 -translate-x-1/2">
+		<section className="absolute bottom-0 left-1/2 z-2 size-60 -translate-x-1/2">
 			<section className="relative aspect-square size-60 w-full">
 				<div className="relative z-2 size-60">
 					{Object.entries(navigatorContent).map(
-						([id, { Icon, label, to }], i) => (
+						([, { Icon, label, to }], i) => (
 							<D20NavigatorItem
 								Icon={Icon}
 								label={label}

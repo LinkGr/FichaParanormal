@@ -1,7 +1,6 @@
 import { Outlet, useParams } from "react-router";
 
 import D20Navigator from "@/features/D20Navigator";
-import DiceIcon from "@/features/DiceIcon";
 import Footer from "@/pages/Character/Ui/Footer";
 import Header from "@/pages/Character/Ui/Header";
 
@@ -15,7 +14,6 @@ const Character = () => {
 				<Outlet />
 			</section>
 			<Footer />
-			<D20Navigator />
 		</main>
 	);
 };
