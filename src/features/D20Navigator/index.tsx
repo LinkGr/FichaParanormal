@@ -1,3 +1,5 @@
+import { twMerge } from "tailwind-merge";
+
 import D20NavigatorItem from "@/features/D20Navigator/D20NavigatorItem";
 import { navigatorContent } from "@/features/D20Navigator/utils/navigatorContent";
 import DiceIcon from "@/features/DiceIcon";
@@ -22,7 +24,10 @@ const D20Navigator = () => {
 								Icon={Icon}
 								label={label}
 								to={to}
-								className={positionList[i]}
+								className={twMerge(
+									"text-background!",
+									positionList[i],
+								)}
 							/>
 						),
 					)}

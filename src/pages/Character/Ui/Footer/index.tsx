@@ -6,7 +6,10 @@ import { navigatorContent } from "@/features/D20Navigator/utils/navigatorContent
 
 const Footer = () => {
 	const { currentPage } = useD20Navigator();
-	const { Icon, label } = navigatorContent[currentPage!];
+
+	if (!currentPage)
+		return <footer className="min-h-16 border-t border-t-black/15" />;
+	const { Icon, label } = navigatorContent[currentPage];
 
 	return (
 		<footer className="flex min-h-16 w-full items-center justify-center border-t border-t-black/15">

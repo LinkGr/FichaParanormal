@@ -31,7 +31,7 @@ export const navigatorContent: Record<
 		label: "Perícias",
 		to: "pericias",
 	},
-	habilidades: {
+	poderes: {
 		Icon: LuZap,
 		label: "Poderes",
 		to: "poderes",

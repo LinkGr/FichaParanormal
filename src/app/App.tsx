@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { BrowserRouter, Route, Routes } from "react-router";
 
 import PageContainer from "@/components/PageContainer";
@@ -9,8 +10,18 @@ import Profile from "@/pages/Character/SheetSections/Profile";
 import Relations from "@/pages/Character/SheetSections/Relations";
 import Skills from "@/pages/Character/SheetSections/Skills";
 import Home from "@/pages/Home";
+import ThemeStore from "@/stores/ThemeStore";
 
 function App() {
+	const { theme, themeInitializer } = ThemeStore();
+
+	useEffect(() => {
+		themeInitializer();
+
+		const html = document.getElementsByTagName("html")[0];
+		html.setAttribute("data-theme", theme);
+	}, [themeInitializer, theme]);
+
 	return (
 		<BrowserRouter>
 			<Routes>

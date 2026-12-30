@@ -27,17 +27,14 @@ export default defineConfig([
 		},
 		settings: {
 			"better-tailwindcss": {
-				// Caminho do CSS onde está o @import "tailwindcss";
 				entryPoint: "src/styles/index.css",
-				// Opcional: funções extras onde você escreve classes Tailwind
+
 				callees: ["twMerge", "twJoin", "tv", "cn"],
 			},
 		},
 		rules: {
 			...reactHooks.configs.recommended.rules,
-			// Regras de corretude (pega classes inválidas, duplicadas e conflitos)
 			...betterTailwind.configs["recommended-warn"].rules,
-			// Desativa a ordenação no ESLint se você já faz isso no Prettier
 			"better-tailwindcss/enforce-consistent-class-order": "off",
 			"react-refresh/only-export-components": [
 				"warn",
@@ -47,8 +44,8 @@ export default defineConfig([
 				"warn",
 				{ argsIgnorePattern: "^_" },
 			],
+			"better-tailwindcss/enforce-consistent-line-wrapping": "off",
 		},
 	},
-	// Continua sempre por último
 	eslintConfigPrettier,
 ]);
