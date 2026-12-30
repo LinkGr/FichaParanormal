@@ -7,7 +7,7 @@ interface TLabeledIcon {
 
 const LabeledIcon = ({ Icon, label }: TLabeledIcon) => {
 	return (
-		<div className="flex flex-col items-center justify-center gap-1">
+		<div className="flex w-fit flex-col items-center justify-center gap-1">
 			<Icon size={"1.6rem"} />
 			<p className="text-description font-semibold">{label}</p>
 		</div>

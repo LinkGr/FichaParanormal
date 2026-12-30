@@ -1,5 +1,5 @@
 const Inventory = () => {
-	return <section>Inventario</section>;
+	return <section className="px-responsive">Inventario</section>;
 };
 
 export default Inventory;

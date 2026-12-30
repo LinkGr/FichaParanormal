@@ -1,5 +1,5 @@
 const Relations = () => {
-	return <section>Relações</section>;
+	return <section className="px-responsive">Relações</section>;
 };
 
 export default Relations;

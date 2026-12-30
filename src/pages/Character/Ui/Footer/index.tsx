@@ -3,6 +3,8 @@ import LabeledIcon from "@/components/UI/others/LabeledIcon";
 import D20Navigator from "@/features/D20Navigator";
 import useD20Navigator from "@/features/D20Navigator/hooks/useD20Navigator";
 import { navigatorContent } from "@/features/D20Navigator/utils/navigatorContent";
+import ExitButton from "@/pages/Character/Ui/ExitButton";
+import OptionsButton from "@/pages/Character/Ui/OptionsButton";
 
 const Footer = () => {
 	const { currentPage } = useD20Navigator();
@@ -12,11 +14,19 @@ const Footer = () => {
 	const { Icon, label } = navigatorContent[currentPage];
 
 	return (
-		<footer className="flex min-h-16 w-full items-center justify-center border-t border-t-black/15">
-			<DialogButton
-				triggerContent={<LabeledIcon Icon={Icon} label={label} />}
-				popupContent={<D20Navigator />}
-			/>
+		<footer className="grid min-h-16 w-full grid-cols-3 items-center justify-between border-t border-t-black/15 px-8">
+			<div>
+				<ExitButton />
+			</div>
+			<div className="justify-self-center">
+				<DialogButton
+					triggerContent={<LabeledIcon Icon={Icon} label={label} />}
+					popupContent={<D20Navigator />}
+				/>
+			</div>
+			<div className="justify-self-end">
+				<OptionsButton />
+			</div>
 		</footer>
 	);
 };

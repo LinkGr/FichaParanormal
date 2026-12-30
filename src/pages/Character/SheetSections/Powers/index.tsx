@@ -1,5 +1,5 @@
 const Powers = () => {
-	return <section>Poderes</section>;
+	return <section className="px-responsive">Poderes</section>;
 };
 
 export default Powers;

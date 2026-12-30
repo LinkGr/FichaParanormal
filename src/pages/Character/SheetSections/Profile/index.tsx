@@ -1,5 +1,5 @@
 const Profile = () => {
-	return <section>Perfil</section>;
+	return <section className="px-responsive">Perfil</section>;
 };
 
 export default Profile;

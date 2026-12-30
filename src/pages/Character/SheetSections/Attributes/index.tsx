@@ -1,5 +1,5 @@
 const Attributes = () => {
-	return <section>Atributos</section>;
+	return <section className="px-responsive">Atributos</section>;
 };
 
 export default Attributes;

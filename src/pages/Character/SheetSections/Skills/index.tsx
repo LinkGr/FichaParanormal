@@ -1,5 +1,5 @@
 const Skills = () => {
-	return <section>Pericias</section>;
+	return <section className="px-responsive">Pericias</section>;
 };
 
 export default Skills;
