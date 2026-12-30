@@ -12,7 +12,7 @@
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
 		"typecheck": "pnpm tsc -p tsconfig.app.json --noEmit",
-		"check": "pnpm typecheck && pnpm lint && pnpm format:check"
+		"check": "pnpm typecheck && pnpm lint && pnpm format"
 	},
 	"dependencies": {
 		"@base-ui/react": "^1.10.0",

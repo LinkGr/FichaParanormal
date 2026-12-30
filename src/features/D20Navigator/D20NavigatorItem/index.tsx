@@ -1,7 +1,9 @@
-import NavigationStore from "@/stores/NavigationStore";
 import type { ElementType } from "react";
 import { NavLink, type NavLinkProps } from "react-router";
 import { twMerge, type ClassNameValue } from "tailwind-merge";
+
+import LabeledIcon from "@/components/UI/others/LabeledIcon";
+import NavigationStore from "@/stores/NavigationStore";
 
 interface TD20NavigatorItem extends NavLinkProps {
 	Icon: ElementType;
@@ -19,13 +21,12 @@ const D20NavigatorItem = ({
 		<NavLink
 			onClick={closeNavigation}
 			className={twMerge(
-				"absolute flex size-20 flex-col items-center justify-center gap-1 rounded-[3000px] bg-foreground-muted",
+				`absolute flex size-20 flex-col items-center justify-center gap-1 rounded-[3000px] bg-foreground-muted`,
 				className as ClassNameValue,
 			)}
 			{...props}
 		>
-			<Icon size={"1.6rem"} />
-			<p className="text-description font-semibold">{label}</p>
+			<LabeledIcon Icon={Icon} label={label} />
 		</NavLink>
 	);
 };

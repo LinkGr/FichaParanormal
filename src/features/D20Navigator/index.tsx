@@ -1,6 +1,6 @@
 import D20NavigatorItem from "@/features/D20Navigator/D20NavigatorItem";
+import { navigatorContent } from "@/features/D20Navigator/utils/navigatorContent";
 import DiceIcon from "@/features/DiceIcon";
-import { navigatorContent } from "@/features/D20Navigator/navigatorContent";
 
 const positionList = [
 	"-top-8 left-1/2 -translate-x-1/2",

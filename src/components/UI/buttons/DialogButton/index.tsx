@@ -1,7 +1,8 @@
-import NavigationStore from "@/stores/NavigationStore";
+import type { ReactElement } from "react";
 import { Dialog } from "@base-ui/react";
 import { AnimatePresence, motion } from "motion/react";
-import type { ReactElement } from "react";
+
+import NavigationStore from "@/stores/NavigationStore";
 
 type TDialogButton = {
 	triggerContent: ReactElement;

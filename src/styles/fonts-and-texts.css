@@ -17,7 +17,7 @@
 }
 
 @theme {
-	--font-notoserif: "Newsreader", Georgia, serif;
+	--font-newsreader: "Newsreader", Georgia, serif;
 	--font-montserrat: "Montserrat", system-ui, -apple-system, sans-serif;
 
 	--text-h1: clamp(2rem, 0.5rem + 3.75vw, 3.5rem);

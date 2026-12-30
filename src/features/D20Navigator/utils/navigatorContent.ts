@@ -1,12 +1,12 @@
-import {
-	LuIdCard,
-	LuActivity,
-	LuClipboardList,
-	LuZap,
-	LuBackpack,
-	LuHeartHandshake,
-} from "react-icons/lu";
 import type { ElementType } from "react";
+import {
+	LuActivity,
+	LuBackpack,
+	LuClipboardList,
+	LuHeartHandshake,
+	LuIdCard,
+	LuZap,
+} from "react-icons/lu";
 
 export const navigatorContent: Record<
 	string,

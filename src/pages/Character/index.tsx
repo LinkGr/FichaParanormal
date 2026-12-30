@@ -1,11 +1,11 @@
-import { Outlet, useParams } from "react-router";
+import { Outlet } from "react-router";
 
-import D20Navigator from "@/features/D20Navigator";
+//import D20Navigator from "@/features/D20Navigator";
 import Footer from "@/pages/Character/Ui/Footer";
 import Header from "@/pages/Character/Ui/Header";
 
 const Character = () => {
-	const { characterID } = useParams();
+	//const { characterID } = useParams();
 
 	return (
 		<main className="relative flex size-full flex-col">
