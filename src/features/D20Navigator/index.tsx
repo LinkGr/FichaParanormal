@@ -1,11 +1,37 @@
+import D20NavigatorItem from "@/features/D20Navigator/D20NavigatorItem";
 import DiceIcon from "@/features/DiceIcon";
+import { navigatorContent } from "@/features/D20Navigator/navigatorContent";
+
+const positionList = [
+	"-top-8 left-1/2 -translate-x-1/2",
+	"bottom-4/7 -right-5 ",
+	"bottom-1/9 -right-5 ",
+	"-bottom-7 left-1/2 -translate-x-1/2",
+	"bottom-1/9 -left-5",
+	"bottom-4/7 -left-5",
+];
 
 const D20Navigator = () => {
 	return (
-		<section className="absolute bottom-0 left-1/2 z-2 mb-6 size-60 -translate-x-1/2">
-			<div className="relative aspect-square w-full">
-				<DiceIcon diceStep={20} containerClassName="w-full" />
-			</div>
+		<section className="absolute bottom-0 left-1/2 z-2 mb-10 size-60 -translate-x-1/2">
+			<section className="relative aspect-square size-60 w-full">
+				<div className="relative z-2 size-60">
+					{Object.entries(navigatorContent).map(
+						([id, { Icon, label, to }], i) => (
+							<D20NavigatorItem
+								Icon={Icon}
+								label={label}
+								to={to}
+								className={positionList[i]}
+							/>
+						),
+					)}
+				</div>
+				<DiceIcon
+					diceStep={20}
+					containerClassName="absolute top-0 left-0 w-full"
+				/>
+			</section>
 		</section>
 	);
 };

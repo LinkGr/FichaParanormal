@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from "react-router";
 import PageContainer from "@/components/PageContainer";
 import Character from "@/pages/Character";
 import Attributes from "@/pages/Character/SheetSections/Attributes";
-import Habilities from "@/pages/Character/SheetSections/Habilities";
+import Powers from "@/pages/Character/SheetSections/Powers";
 import Inventory from "@/pages/Character/SheetSections/Inventory";
 import Profile from "@/pages/Character/SheetSections/Profile";
 import Relations from "@/pages/Character/SheetSections/Relations";
@@ -23,7 +23,7 @@ function App() {
 						<Route path="perfil" element={<Profile />} />
 						<Route path="atributos" element={<Attributes />} />
 						<Route path="pericias" element={<Skills />} />
-						<Route path="habilidades" element={<Habilities />} />
+						<Route path="poderes" element={<Powers />} />
 						<Route path="inventario" element={<Inventory />} />
 						<Route path="relacoes" element={<Relations />} />
 					</Route>
