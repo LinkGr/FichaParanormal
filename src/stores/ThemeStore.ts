@@ -37,7 +37,7 @@ const ThemeStore = create<TThemeStore>((set, get) => ({
 				break;
 		}
 	},
-	accentColorHsl: { h: 139, s: 31, l: 30.8 },
+	accentColorHsl: { h: 0, s: 0, l: 50 },
 	setAccentColor: (hsl) => set(() => ({ accentColorHsl: hsl })),
 }));
 

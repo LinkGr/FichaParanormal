@@ -7,6 +7,7 @@ import {
 } from "@/features/DiceIcon/style/diceVariants";
 import { textAlign } from "@/features/DiceIcon/style/textAlign";
 import type { TDiceIcon } from "@/features/DiceIcon/types/TDiceIcon";
+import ThemeStore from "@/stores/ThemeStore";
 
 const DiceIcon = ({
 	diceStep = 4,
@@ -16,6 +17,8 @@ const DiceIcon = ({
 	textClassName,
 	diceIconClassName,
 }: TDiceIcon) => {
+	const { h, s, l } = ThemeStore((state) => state.accentColorHsl);
+
 	return (
 		<div
 			className={twMerge(
@@ -37,9 +40,16 @@ const DiceIcon = ({
 			<SvgIcon
 				diceStep={diceStep}
 				className={twMerge(
-					"absolute top-0 left-0 z-1 aspect-square w-full fill-foreground stroke-0",
+					"absolute top-0 left-0 z-1 aspect-square w-full fill-variable-dark stroke-0",
 					diceIconClassName,
 				)}
+				style={
+					{
+						"--h": h,
+						"--s": `${s}%`,
+						"--l": `${l}%`,
+					} as React.CSSProperties
+				}
 			/>
 		</div>
 	);
