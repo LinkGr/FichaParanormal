@@ -24,6 +24,7 @@ const D20Navigator = () => {
 								Icon={Icon}
 								label={label}
 								to={to}
+								key={"navigation-item-" + label}
 								className={twMerge(
 									"text-background!",
 									positionList[i],

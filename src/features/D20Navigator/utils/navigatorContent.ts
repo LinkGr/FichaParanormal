@@ -36,10 +36,10 @@ export const navigatorContent: Record<
 		label: "Poderes",
 		to: "poderes",
 	},
-	inventario: {
+	itens: {
 		Icon: LuBackpack,
-		label: "Inventário",
-		to: "inventario",
+		label: "Itens",
+		to: "itens",
 	},
 	relacoes: {
 		Icon: LuHeartHandshake,

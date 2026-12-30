@@ -14,7 +14,7 @@ const Footer = () => {
 	const { Icon, label } = navigatorContent[currentPage];
 
 	return (
-		<footer className="grid min-h-16 w-full grid-cols-3 items-center justify-between border-t border-t-black/15 px-8">
+		<footer className="grid min-h-16 w-full grid-cols-3 items-center justify-between border-t border-t-black/15 px-6">
 			<div>
 				<ExitButton />
 			</div>

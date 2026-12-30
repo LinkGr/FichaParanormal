@@ -4,7 +4,7 @@ import { BrowserRouter, Route, Routes } from "react-router";
 import PageContainer from "@/components/PageContainer";
 import Character from "@/pages/Character";
 import Attributes from "@/pages/Character/SheetSections/Attributes";
-import Inventory from "@/pages/Character/SheetSections/Inventory";
+import Items from "@/pages/Character/SheetSections/Items";
 import Powers from "@/pages/Character/SheetSections/Powers";
 import Profile from "@/pages/Character/SheetSections/Profile";
 import Relations from "@/pages/Character/SheetSections/Relations";
@@ -35,7 +35,7 @@ function App() {
 						<Route path="atributos" element={<Attributes />} />
 						<Route path="pericias" element={<Skills />} />
 						<Route path="poderes" element={<Powers />} />
-						<Route path="inventario" element={<Inventory />} />
+						<Route path="itens" element={<Items />} />
 						<Route path="relacoes" element={<Relations />} />
 					</Route>
 				</Route>
