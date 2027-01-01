@@ -10,7 +10,7 @@ const Character = () => {
 	return (
 		<section className="relative flex size-full flex-col">
 			<Header />
-			<section className="flex-1">
+			<section className="flex min-h-0 flex-1 flex-col">
 				<Outlet />
 			</section>
 			<Footer />

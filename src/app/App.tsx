@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { BrowserRouter, Route, Routes } from "react-router";
 
-import PageContainer from "@/components/PageContainer";
+import PageContainer from "@/components/UI/others/PageContainer";
 import Character from "@/pages/Character";
 import Attributes from "@/pages/Character/SheetSections/Attributes";
 import Items from "@/pages/Character/SheetSections/Items";
