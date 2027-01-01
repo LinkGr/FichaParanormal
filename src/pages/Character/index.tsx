@@ -8,13 +8,13 @@ const Character = () => {
 	//const { characterID } = useParams();
 
 	return (
-		<main className="relative flex size-full flex-col">
+		<section className="relative flex size-full flex-col">
 			<Header />
 			<section className="flex-1">
 				<Outlet />
 			</section>
 			<Footer />
-		</main>
+		</section>
 	);
 };
 

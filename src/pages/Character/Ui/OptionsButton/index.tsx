@@ -5,7 +5,7 @@ import LabeledIcon from "@/components/UI/others/LabeledIcon";
 const OptionsButton = () => {
 	return (
 		<button className="w-fit">
-			<LabeledIcon Icon={LuUserRoundCog} label="Opções" />
+			<LabeledIcon Icon={LuUserRoundCog} label={"Opções"} />
 		</button>
 	);
 };

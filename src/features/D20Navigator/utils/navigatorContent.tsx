@@ -24,26 +24,31 @@ export const navigatorContent: Record<
 	atributos: {
 		Icon: LuActivity,
 		label: "Atributos",
+
 		to: "atributos",
 	},
 	pericias: {
 		Icon: LuClipboardList,
 		label: "Perícias",
+
 		to: "pericias",
 	},
 	poderes: {
 		Icon: LuZap,
 		label: "Poderes",
+
 		to: "poderes",
 	},
 	itens: {
 		Icon: LuBackpack,
 		label: "Itens",
+
 		to: "itens",
 	},
 	relacoes: {
 		Icon: LuHeartHandshake,
 		label: "Relações",
+
 		to: "relacoes",
 	},
 };

@@ -1,7 +1,10 @@
-import type { HSLColor } from '@/stores/ThemeStore'
+import type { HSLColor } from "@/stores/ThemeStore";
 
-const getHSLAStyle = ({ h, s, l }: HSLColor, alpha: number) => {
-	return `hsla(${h}deg, ${s}%, ${l}%, ${alpha})`
+interface HSLAColor extends HSLColor {
+	alpha?: number;
 }
 
-export default getHSLAStyle
+const getHSLAStyle = ({ h, s, l, alpha = 1 }: HSLAColor) =>
+	`hsla(${h}deg, ${s}%, ${l}%, ${alpha})`;
+
+export default getHSLAStyle;

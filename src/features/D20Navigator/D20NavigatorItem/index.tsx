@@ -3,9 +3,9 @@ import { NavLink, type NavLinkProps } from "react-router";
 import { twMerge, type ClassNameValue } from "tailwind-merge";
 
 import LabeledIcon from "@/components/UI/others/LabeledIcon";
-import NavigationStore from "@/stores/NavigationStore";
+import NavigationStore from "@/features/D20Navigator/stores/NavDialogStore";
 import ThemeStore from "@/stores/ThemeStore";
-import getStylesByAccentColor from "@/utils/color/getStylesByAccentColor";
+import getContrastTextClass from "@/utils/color/getContrastTextClass";
 
 interface TD20NavigatorItem extends Omit<NavLinkProps, "draggable"> {
 	Icon: ElementType;
@@ -19,17 +19,13 @@ const D20NavigatorItem = ({
 	style,
 	...props
 }: TD20NavigatorItem) => {
-	const { h, s, l } = ThemeStore((state) => state.accentColorHsl);
-	const theme = ThemeStore((state) => state.theme);
-	const { textContrastClass } = getStylesByAccentColor({
-		hsl: { h, s, l },
-		theme,
-	});
-	const closeNavigation = NavigationStore((state) => state.closeNavigation);
+	const { h, s, l } = ThemeStore((s) => s.accentColorHsl);
+	const textContrastClass = getContrastTextClass({ h, s, l });
+	const setNavigationOpen = NavigationStore((s) => s.setNavOpen);
 
 	return (
 		<NavLink
-			onClick={closeNavigation}
+			onClick={() => setNavigationOpen(false)}
 			className={twMerge(
 				`absolute flex size-19 flex-col items-center justify-center gap-1 rounded-[3000px] bg-variable transition-colors hover:bg-variable-light`,
 				textContrastClass,
@@ -38,6 +34,7 @@ const D20NavigatorItem = ({
 			draggable={false}
 			style={
 				{
+					...style,
 					"--h": h,
 					"--s": `${s}%`,
 					"--l": `${l}%`,

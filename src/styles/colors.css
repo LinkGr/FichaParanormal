@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+:root {
+	--h: 0;
+	--s: 0%;
+	--l: 50%;
+}
+
 /*Light Color*/
 @theme {
 	/*Text*/

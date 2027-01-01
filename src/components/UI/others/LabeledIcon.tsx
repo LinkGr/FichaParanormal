@@ -4,7 +4,7 @@ import { twMerge } from "tailwind-merge";
 interface TLabeledIcon {
 	Icon: ElementType;
 	label: string;
-	className: string;
+	className?: string;
 }
 
 const LabeledIcon = ({ Icon, label, className }: TLabeledIcon) => {
@@ -16,7 +16,7 @@ const LabeledIcon = ({ Icon, label, className }: TLabeledIcon) => {
 			)}
 		>
 			<Icon size={"1.4rem"} />
-			<p className={twMerge("text-description font-semibold")}>{label}</p>
+			<p className="text-description font-semibold">{label}</p>
 		</div>
 	);
 };

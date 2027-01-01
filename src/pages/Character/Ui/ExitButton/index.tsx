@@ -6,7 +6,7 @@ import LabeledIcon from "@/components/UI/others/LabeledIcon";
 const ExitButton = () => {
 	return (
 		<NavLink to="../" className="w-fit">
-			<LabeledIcon Icon={LuDoorOpen} label="Sair" />
+			<LabeledIcon Icon={LuDoorOpen} label={"Sair"} />
 		</NavLink>
 	);
 };

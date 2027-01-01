@@ -13,14 +13,19 @@ import Home from "@/pages/Home";
 import ThemeStore from "@/stores/ThemeStore";
 
 function App() {
-	const { theme, themeInitializer } = ThemeStore();
+	const theme = ThemeStore((state) => state.theme);
+	const { h, s, l } = ThemeStore((state) => state.accentColorHsl);
 
 	useEffect(() => {
-		themeInitializer();
+		document.documentElement.setAttribute("data-theme", theme);
+	}, [theme]);
 
-		const html = document.getElementsByTagName("html")[0];
-		html.setAttribute("data-theme", theme);
-	}, [themeInitializer, theme]);
+	useEffect(() => {
+		const root = document.documentElement;
+		root.style.setProperty("--h", String(h));
+		root.style.setProperty("--s", `${s}%`);
+		root.style.setProperty("--l", `${l}%`);
+	}, [h, s, l]);
 
 	return (
 		<BrowserRouter>
