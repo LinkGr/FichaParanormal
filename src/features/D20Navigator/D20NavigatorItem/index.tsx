@@ -5,7 +5,6 @@ import { twMerge, type ClassNameValue } from "tailwind-merge";
 import LabeledIcon from "@/components/UI/others/LabeledIcon";
 import NavigationStore from "@/features/D20Navigator/stores/NavDialogStore";
 import ThemeStore from "@/stores/ThemeStore";
-import getContrastTextClass from "@/utils/color/getContrastTextClass";
 
 interface TD20NavigatorItem extends Omit<NavLinkProps, "draggable"> {
 	Icon: ElementType;
@@ -20,7 +19,6 @@ const D20NavigatorItem = ({
 	...props
 }: TD20NavigatorItem) => {
 	const { h, s, l } = ThemeStore((s) => s.accentColorHsl);
-	const textContrastClass = getContrastTextClass({ h, s, l });
 	const setNavigationOpen = NavigationStore((s) => s.setNavOpen);
 
 	return (
@@ -28,7 +26,6 @@ const D20NavigatorItem = ({
 			onClick={() => setNavigationOpen(false)}
 			className={twMerge(
 				`absolute flex size-19 flex-col items-center justify-center gap-1 rounded-[3000px] bg-variable transition-colors hover:bg-variable-light`,
-				textContrastClass,
 				className as ClassNameValue,
 			)}
 			draggable={false}
@@ -45,7 +42,7 @@ const D20NavigatorItem = ({
 			<LabeledIcon
 				Icon={Icon}
 				label={label}
-				className={textContrastClass}
+				className={"text-variable-foreground"}
 			/>
 		</NavLink>
 	);

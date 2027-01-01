@@ -8,4 +8,5 @@
 	--color-variable-light: hsl(
 		var(--h, 0) var(--s, 0%) calc(var(--l, 0%) + 10%)
 	);
+	--color-variable-foreground: var(--variable-fg);
 }

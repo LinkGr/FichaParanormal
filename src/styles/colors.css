@@ -4,6 +4,7 @@
 	--h: 0;
 	--s: 0%;
 	--l: 50%;
+	--variable-fg: var(--color-zinc-950);
 }
 
 /*Light Color*/

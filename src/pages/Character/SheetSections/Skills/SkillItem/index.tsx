@@ -1,8 +1,7 @@
+import { twMerge } from "tailwind-merge";
+
 import DiceIcon from "@/features/DiceIcon";
 import type { TDiceSteps } from "@/features/DiceIcon/types/DiceSteps";
-import ThemeStore from "@/stores/ThemeStore";
-import getContrastTextClass from "@/utils/color/getContrastTextClass";
-import { twMerge } from "tailwind-merge";
 
 type TSkillItem = {
 	skillName: string;
@@ -17,18 +16,12 @@ const SkillItem = ({
 	attributeName,
 	attributeDiceStep,
 }: TSkillItem) => {
-	const accentColorHsl = ThemeStore((s) => s.accentColorHsl);
-	const contrastClass = getContrastTextClass(accentColorHsl);
-
 	return (
-		<li className="grid h-fit w-full grid-cols-[2fr_1fr_1fr] items-stretch">
-			<div
-				className={twMerge(
-					"flex items-center justify-center rounded bg-variable p-1",
-					contrastClass,
-				)}
-			>
-				<span className="text-body">{skillName}</span>
+		<li className="grid h-fit w-full grid-cols-[2fr_1fr_1fr] items-stretch transition-colors">
+			<div className="flex items-center justify-center rounded-md bg-variable p-1">
+				<span className="text-body text-variable-foreground">
+					{skillName}
+				</span>
 			</div>
 			<div className="flex items-center justify-between px-2">
 				<DiceIcon showNumber size="md" diceStep={skillDiceStep} />
@@ -37,8 +30,8 @@ const SkillItem = ({
 				</span>
 				<DiceIcon showNumber size="md" diceStep={attributeDiceStep} />
 			</div>
-			<div className="flex items-center justify-center rounded bg-variable p-1">
-				<span className={twMerge("text-body", contrastClass)}>
+			<div className="flex items-center justify-center rounded-md bg-variable p-1">
+				<span className={twMerge("text-body text-variable-foreground")}>
 					{attributeName}
 				</span>
 			</div>

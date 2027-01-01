@@ -9,7 +9,7 @@ const UiButton = ({ className, ...props }: TUiButton) => {
 	return (
 		<Button
 			className={twMerge(
-				`flex cursor-pointer items-center justify-center gap-1 rounded-sm bg-foreground px-4 py-2 text-body text-background`,
+				`flex cursor-pointer items-center justify-center gap-1 rounded-md bg-foreground px-4 py-2 text-body text-background`,
 				className,
 			)}
 			{...props}

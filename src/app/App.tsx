@@ -25,6 +25,10 @@ function App() {
 		root.style.setProperty("--h", String(h));
 		root.style.setProperty("--s", `${s}%`);
 		root.style.setProperty("--l", `${l}%`);
+		root.style.setProperty(
+			"--variable-fg",
+			l >= 50 ? "var(--color-zinc-950)" : "var(--color-zinc-50)",
+		);
 	}, [h, s, l]);
 
 	return (
