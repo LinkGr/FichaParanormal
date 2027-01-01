@@ -14,7 +14,7 @@ const SectionTitle = ({
 	return (
 		<div
 			className={twMerge(
-				"w-40 rounded bg-variable py-2 uppercase",
+				"w-40 rounded-md bg-variable py-2 uppercase",
 				containerClassName,
 			)}
 		>

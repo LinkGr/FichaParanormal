@@ -8,7 +8,7 @@ import SectionTitle from "@/pages/Character/Ui/SectionTitle";
 
 const Dossier = () => {
 	return (
-		<section className="flex h-full flex-1 flex-col gap-4 min-h-0 py-2">
+		<section className="flex h-full min-h-0 flex-1 flex-col gap-4 py-2">
 			<div className="flex w-full px-responsive">
 				<SectionTitle sectionTitle="Dossiê" />
 			</div>

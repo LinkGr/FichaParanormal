@@ -1,31 +1,29 @@
 @import "tailwindcss";
 
-@layer scroll-bar {
-	.scrollbar-hsl {
-		@supports not selector(::-webkit-scrollbar) {
-			scrollbar-width: thin;
-			scrollbar-color: var(--color-variable) transparent;
-		}
+@utility scrollbar-hsl {
+	@supports not selector(::-webkit-scrollbar) {
+		scrollbar-width: thin;
+		scrollbar-color: var(--color-variable) transparent;
 	}
 
-	.scrollbar-hsl::-webkit-scrollbar {
+	&::-webkit-scrollbar {
 		width: 8px;
 		height: 8px;
 	}
 
-	.scrollbar-hsl::-webkit-scrollbar-track {
+	&::-webkit-scrollbar-track {
 		background: transparent;
 		border-top: 6px solid var(--color-variable-dark);
 		border-bottom: 6px solid var(--color-variable-dark);
 		border-radius: 1000px;
 	}
 
-	.scrollbar-hsl::-webkit-scrollbar-thumb {
+	&::-webkit-scrollbar-thumb {
 		border-radius: 9999px;
 		background-color: var(--color-variable);
 	}
 
-	.scrollbar-hsl::-webkit-scrollbar-thumb:hover {
+	&::-webkit-scrollbar-thumb:hover {
 		background-color: var(--color-variable-dark);
 	}
 }
