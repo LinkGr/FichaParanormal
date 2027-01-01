@@ -16,7 +16,7 @@ const ThemeStore = create<TThemeStore>()(
 			theme: "light",
 			switchTheme: () =>
 				set({ theme: get().theme === "light" ? "dark" : "light" }),
-			accentColorHsl: { h: 0, s: 0, l: 50 },
+			accentColorHsl: { h: 40, s: 20, l: 70 },
 			setAccentColor: (hsl) => set({ accentColorHsl: hsl }),
 		}),
 		{
