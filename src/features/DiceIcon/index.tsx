@@ -37,7 +37,7 @@ const DiceIcon = ({
 			<SvgIcon
 				diceStep={diceStep}
 				className={twMerge(
-					"absolute top-0 left-0 aspect-square w-full fill-variable-dark stroke-0",
+					"absolute top-0 left-0 aspect-square w-full fill-variable-dark transition-colors stroke-0",
 					diceIconClassName,
 				)}
 			/>

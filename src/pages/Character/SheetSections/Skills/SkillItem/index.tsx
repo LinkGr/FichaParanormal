@@ -1,5 +1,3 @@
-import { twMerge } from "tailwind-merge";
-
 import DiceIcon from "@/features/DiceIcon";
 import type { TDiceSteps } from "@/features/DiceIcon/types/DiceSteps";
 
@@ -17,9 +15,9 @@ const SkillItem = ({
 	attributeDiceStep,
 }: TSkillItem) => {
 	return (
-		<li className="grid h-fit w-full grid-cols-[2fr_1fr_1fr] items-stretch transition-colors">
-			<div className="flex items-center justify-center rounded-md bg-variable p-1">
-				<span className="text-body text-variable-foreground">
+		<li className="grid h-fit w-full grid-cols-[2fr_1fr_1fr] items-stretch">
+			<div className="flex items-center justify-center rounded-md bg-variable p-1 transition-colors">
+				<span className="text-body text-variable-foreground transition-colors">
 					{skillName}
 				</span>
 			</div>
@@ -30,8 +28,8 @@ const SkillItem = ({
 				</span>
 				<DiceIcon showNumber size="md" diceStep={attributeDiceStep} />
 			</div>
-			<div className="flex items-center justify-center rounded-md bg-variable p-1">
-				<span className={twMerge("text-body text-variable-foreground")}>
+			<div className="flex items-center justify-center rounded-md bg-variable p-1 transition-colors">
+				<span className="text-body text-variable-foreground transition-colors">
 					{attributeName}
 				</span>
 			</div>
