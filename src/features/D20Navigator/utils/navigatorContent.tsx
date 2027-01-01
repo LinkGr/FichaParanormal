@@ -16,10 +16,10 @@ export const navigatorContent: Record<
 		to: string;
 	}
 > = {
-	perfil: {
+	dossie: {
 		Icon: LuIdCard,
-		label: "Perfil",
-		to: "perfil",
+		label: "Dossiê",
+		to: "dossie",
 	},
 	atributos: {
 		Icon: LuActivity,

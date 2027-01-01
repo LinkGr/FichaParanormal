@@ -7,7 +7,7 @@ const HeroSection = () => {
 	const navigate = useNavigate();
 
 	const handleNewCharacter = () => {
-		navigate(`personagem/${uuidv7()}/perfil`);
+		navigate(`personagem/${uuidv7()}/dossie`);
 	};
 
 	const handleSavedCharacters = () => {

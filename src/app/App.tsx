@@ -6,7 +6,7 @@ import Character from "@/pages/Character";
 import Attributes from "@/pages/Character/SheetSections/Attributes";
 import Items from "@/pages/Character/SheetSections/Items";
 import Powers from "@/pages/Character/SheetSections/Powers";
-import Profile from "@/pages/Character/SheetSections/Profile";
+import Dossier from "@/pages/Character/SheetSections/Dossier";
 import Relations from "@/pages/Character/SheetSections/Relations";
 import Skills from "@/pages/Character/SheetSections/Skills";
 import Home from "@/pages/Home";
@@ -40,7 +40,7 @@ function App() {
 						path="personagem/:characterID"
 						element={<Character />}
 					>
-						<Route path="perfil" element={<Profile />} />
+						<Route path="dossie" element={<Dossier />} />
 						<Route path="atributos" element={<Attributes />} />
 						<Route path="pericias" element={<Skills />} />
 						<Route path="poderes" element={<Powers />} />

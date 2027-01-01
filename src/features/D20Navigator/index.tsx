@@ -5,7 +5,7 @@ import { navigatorContent } from "@/features/D20Navigator/utils/navigatorContent
 import DiceIcon from "@/features/DiceIcon";
 
 const BUTTON_POSITIONS: Record<string, ClassNameValue> = {
-	perfil: "-top-8 left-1/2 -translate-x-1/2",
+	dossie: "-top-8 left-1/2 -translate-x-1/2",
 	atributos: "bottom-4/7 -right-5",
 	pericias: "bottom-1/9 -right-5",
 	poderes: "-bottom-7 left-1/2 -translate-x-1/2",

@@ -3,10 +3,10 @@
 @theme inline {
 	--color-variable: hsl(var(--h, 0) var(--s, 0%) var(--l, 0%));
 	--color-variable-dark: hsl(
-		var(--h, 0) var(--s, 0%) calc(var(--l, 0%) - 10%)
+		var(--h, 0) var(--s, 0%) calc(var(--l, 0%) - 15%)
 	);
 	--color-variable-light: hsl(
-		var(--h, 0) var(--s, 0%) calc(var(--l, 0%) + 10%)
+		var(--h, 0) var(--s, 0%) calc(var(--l, 0%) + 15%)
 	);
 	--color-variable-foreground: var(--variable-fg);
 }

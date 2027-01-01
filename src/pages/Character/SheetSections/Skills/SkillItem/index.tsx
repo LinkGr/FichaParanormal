@@ -16,7 +16,7 @@ const SkillItem = ({
 }: TSkillItem) => {
 	return (
 		<li className="grid h-fit w-full grid-cols-[2fr_1fr_1fr] items-stretch">
-			<div className="flex items-center justify-center rounded-md bg-variable p-1 transition-colors">
+			<div className="flex items-center justify-center rounded-md bg-variable-dark p-1 transition-colors">
 				<span className="text-body text-variable-foreground transition-colors">
 					{skillName}
 				</span>
@@ -28,7 +28,7 @@ const SkillItem = ({
 				</span>
 				<DiceIcon showNumber size="md" diceStep={attributeDiceStep} />
 			</div>
-			<div className="flex items-center justify-center rounded-md bg-variable p-1 transition-colors">
+			<div className="flex items-center justify-center rounded-md bg-variable-dark p-1 transition-colors">
 				<span className="text-body text-variable-foreground transition-colors">
 					{attributeName}
 				</span>
